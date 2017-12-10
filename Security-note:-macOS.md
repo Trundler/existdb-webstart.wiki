@@ -1,5 +1,3 @@
-# Security note: macOS
-
 Because the JAR files from this Java Webstart application have been signed with an official [Comodo](https://www.instantssl.com/code-signing-certificate.html) certificate, the application can be started without any annoying security warnings. However, for security reasons macOS does not allow (anymore) to directly open and use the JNLP file that is used to download and start the application.
 
 Specific for macOS the following steps must be made to successfully start the application:
