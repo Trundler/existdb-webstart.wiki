@@ -6,10 +6,9 @@ With the following command the Java Webstart cache can be made empty: `javaws -c
 
 ## Security: MacOSX
 
-Steps:
+Because the JAR files from this Java Webstart application have been signed with an official [Comodo](https://www.instantssl.com/code-signing-certificate.html) certificate, the application can be started without any annoying security warnings. However, for security reasons macOS does not allow (anymore) to directly open and use the JNLP file that is used to download and start the application.
 
-* Prepare webstart : allow download from server
-[[images/controlpanel.png]]
+Specific for macOS the following steps must be made to successfully start the application:
 
 * Click on icon, JNLP file is downloaded
 [[images/dashboard.png]]
@@ -22,3 +21,8 @@ Steps:
 
 * The Webstart security dialog pops-up. The application has been signed by "weXsol", and there are no red warning signs: The application is from a trusted source!
 [[images/security_information.png]]
+
+## Security: self signed certificates
+
+When an application is signed with an untrusted certificate (e.g. a self signed certificate), webstart will block starting application when it is downloaded from a webserver. To work around this feature, add the server to a list of trusted webservers: 
+[[images/controlpanel.png]]
