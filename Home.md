@@ -6,7 +6,7 @@ With the following command the Java Webstart cache can be made empty: `javaws -c
 
 ## Security: MacOSX
 
-<img src="images/controlpanel.png" align="left" height="48" width="48" >
+<img src="images/controlpanel.png" align="left" width="500" >
 
 [[images/controlpanel.png]]
 [[images/dashboard.png]]
